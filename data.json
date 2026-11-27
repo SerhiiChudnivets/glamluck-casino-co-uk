@@ -408,7 +408,7 @@
   "button_background": "#bfeaff",
   "button_text_color": "#17191f",
   "text_color": "#ffffff",
-  "color_highlight_text": "#17191f",
+  "color_highlight_text": "#ffffff",
   "color_main_btn_text": "#17191f",
   "cta_background": "#bfeaff",
   "logo": {
@@ -585,8 +585,8 @@
     }
   ],
   "url": "glamluck-casino.co.uk",
-  "_generated_at": "2026-11-27T18:29:45.871Z",
+  "_generated_at": "2026-11-27T18:52:57.647Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-27T18:29:46.514Z",
-  "_deploy_trigger": "czcjco"
+  "_last_deploy": "2026-11-27T18:52:58.301Z",
+  "_deploy_trigger": "4l9289"
 }
